@@ -1,0 +1,531 @@
+.post-page {
+  max-width: 100%;
+  margin: 0;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 16px;
+  color: var(--accent-blue);
+  font-weight: 500;
+  padding: 0;
+  transition: opacity 0.2s ease;
+}
+
+.back-btn:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.post-author {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.post-content-wrapper {
+  background: var(--card-bg);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 2px var(--shadow);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-content {
+  margin-bottom: 0;
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.post-image-container {
+  margin-top: 16px;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.post-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.vote-count-display {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.comment-input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.comment-input-box textarea {
+  width: 100%;
+  padding: 12px;
+  min-height: 100px;
+  resize: vertical;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.comment-input-box textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  background: var(--bg-primary);
+}
+
+.comment-submit-btn {
+  align-self: flex-start;
+  padding: 8px 16px;
+  background: var(--accent-blue);
+  color: white;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.comment-submit-btn:hover {
+  background: var(--accent-blue-hover);
+}
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.comments-header h3 {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.comment-sort {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  font-size: 14px;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.comment-sort:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+}
+
+.comment {
+  background: var(--bg-secondary);
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 10px;
+  border-left: 3px solid var(--border-color);
+  transition: border-color 0.2s ease;
+}
+
+.comment.reply {
+  margin-left: 32px;
+  background: var(--bg-tertiary);
+  border-left-color: var(--border-color);
+}
+
+.comment.deleted {
+  opacity: 0.6;
+}
+
+.comment-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.comment-author {
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.comment-date {
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.comment-text {
+  margin: 8px 0;
+  line-height: 1.6;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.comment-voting {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.comment-vote-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  color: var(--text-tertiary);
+}
+
+.comment-vote-btn:hover {
+  background: var(--button-hover);
+}
+
+.comment-vote-count {
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 20px;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.comment-action-btn {
+  background: none;
+  border: none;
+  color: var(--text-tertiary);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-weight: 700;
+}
+
+.comment-action-btn:hover {
+  background: var(--button-hover);
+  color: var(--text-primary);
+}
+
+.comment-action-btn.delete {
+  color: var(--accent);
+}
+
+.comment-action-btn.delete:hover {
+  background: rgba(255, 69, 0, 0.1);
+}
+
+.comment-edit {
+  margin-top: 8px;
+}
+
+.comment-edit textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  resize: vertical;
+  min-height: 80px;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.comment-edit textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  background: var(--bg-primary);
+}
+
+.comment-edit-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.comment-edit-actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.reply-form {
+  margin-top: 12px;
+  margin-left: 20px;
+  padding: 12px;
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.reply-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  resize: vertical;
+  min-height: 80px;
+  margin-bottom: 8px;
+  direction: ltr;
+  text-align: left;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.reply-form textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  background: var(--bg-primary);
+}
+
+.reply-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.reply-actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.replies {
+  margin-top: 12px;
+}
+
+.post-header {
+  margin-bottom: 12px;
+}
+
+.post-content-actions {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.post-content-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.post-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.edit-btn, .delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn {
+  background: var(--accent-blue);
+  color: white;
+}
+
+.edit-btn:hover {
+  background: var(--accent-blue-hover);
+}
+
+.delete-btn {
+  background: var(--accent);
+  color: white;
+}
+
+.delete-btn:hover {
+  background: var(--accent-hover);
+}
+
+.edit-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-post-form input,
+.edit-post-form textarea {
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 14px;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.edit-post-form input:focus,
+.edit-post-form textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  background: var(--bg-primary);
+}
+
+.edit-post-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.edit-post-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.edit-post-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.ai-summary-btn {
+  margin-left: auto;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  background: #7c3aed;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.ai-summary-btn:hover {
+  background: #6d28d9;
+}
+
+.ai-summary-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.ai-summary-box {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.ai-summary-box h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ai-summary-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* -------------------------------------------------- */
+/*  ADDITIONS FOR EXPANDED EDIT MODE (FULL WIDTH)     */
+/* -------------------------------------------------- */
+
+/* When editing, make the wrapper wider and clearer */
+.post-editing::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.32);
+  z-index: 1100;
+}
+
+/* fixed, centered wide editor in edit mode */
+.post-editing .post-content-wrapper {
+  position: fixed;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1200px, calc(100% - 64px));
+  max-width: 1200px;
+  z-index: 1200;
+  padding: 28px;
+  border-radius: 12px;
+  margin: 0;
+  box-shadow: 0 20px 60px rgba(2,6,23,0.4);
+}
+
+/* Prevent the edit form from being squeezed */
+.post-editing .edit-post-form {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-editing .edit-post-form input,
+.post-editing .edit-post-form textarea {
+  font-size: 16px;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .post-editing .post-content-wrapper {
+    top: 48px;
+    width: calc(100% - 32px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 18px;
+  }
+}
